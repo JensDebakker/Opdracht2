@@ -9,12 +9,19 @@ import SwiftUI
 
 struct ReturnsView: View {
     var body: some View {
-        VStack {
-                    Text("Flight Return Details")
-                }
+        FlightInfoView(
+            startCountry: "Barcelona",
+            startAb: "BCN",
+            endCountry: "Brussels",
+            endAb: "BRU",
+            title: "Flight Departure",
+            systemImage: "airplane.arrival",
+            flight: "IB1234",
+            seat: "12A",
+            gate: "B42",
+            passenger: "Jens Debakker",
+            flightClass: "Business",
+            flightDate: "14/08/2027"
+               )
     }
-}
-
-#Preview {
-    ReturnsView()
 }

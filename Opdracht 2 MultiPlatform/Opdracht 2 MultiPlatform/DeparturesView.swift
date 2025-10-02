@@ -9,15 +9,19 @@ import SwiftUI
 
 struct DeparturesView: View {
     var body: some View {
-        VStack {
-            HStack{
-                
-            }
-                    Text("Flight Departure Details")
-                }
+        FlightInfoView(
+                    startCountry: "Barcelona",
+                    startAb: "BCN",
+                    endCountry: "Brussels",
+                    endAb: "BRU",
+                    title: "Flight Departure",
+                    systemImage: "airplane.departure",
+                    flight: "IB1234",
+                    seat: "12A",
+                    gate: "B42",
+                    passenger: "Jens Debakker",
+                    flightClass: "Business",
+                    flightDate: "14/08/2027"
+               )
     }
-}
-
-#Preview {
-    DeparturesView()
 }
